@@ -1,6 +1,13 @@
 
 # Lab_02: MFA en Microsoft Entra ID — Operación Moroso
 
+## Resumen
+
+- **Problema:** Bastaba una contraseña para entrar con las cuentas de la directiva.
+- **Solución:** Política de Acceso Condicional que exige MFA, con dos cuentas de emergencia excluidas y prueba previa en modo Solo informe.
+- **Resultado:** Al activar la política, el usuario de prueba tuvo que registrar un segundo factor para continuar. What If confirmó que la cuenta de emergencia quedaba excluida.
+- **Límites:** La política solo cubre un grupo. No hay alertas sobre el uso de las cuentas de emergencia.
+
 ## 1. Descripción del proyecto
 Tras desplegar la infraestructura de identidad híbrida de Mirador de Montepinar SL, Antonio Recio ha decidido que ya no se puede fiar ni de sus propios vecinos.
 
